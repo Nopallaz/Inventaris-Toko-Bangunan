@@ -23,7 +23,7 @@ char hotkey[5] = {'T', 'U', 'H', 'L', 'K'};
 void muatdata() {
     FILE *f = fopen("data.txt", "r");
     jumlah = 0;
-    if (f = NULL) return;
+    if (f == NULL) return;
     while(fscanf(f, "%d|%49[^|]|%99[^|]|%ld\n", &data[jumlah].kelompok, data[jumlah].nama, data[jumlah].deskripsi, &data[jumlah].harga) == 4)
     jumlah++;
     fclose(f);
