@@ -1,0 +1,15 @@
+0|Semen Gresik|Semen portland 50kg|65000
+0|Semen Tiga Roda|Semen portland 50kg|68000
+0|Semen Putih|Semen putih untuk finishing 40kg|95000
+1|Cat Tembok Dulux|Cat tembok interior putih 5kg|185000
+1|Cat Avian|Cat tembok eksterior 5kg|150000
+1|Cat Kayu dan Besi|Cat minyak warna hitam 1kg|55000
+2|Keramik Roman 40x40|Keramik lantai motif polos per dus|85000
+2|Keramik Platinum 30x30|Keramik kamar mandi anti licin per dus|75000
+2|Granit Tile 60x60|Granit lantai glossy per dus|250000
+3|Kloset Duduk Toto|Kloset duduk putih lengkap|1500000
+3|Kran Air Onda|Kran dinding stainless|45000
+3|Wastafel Ina|Wastafel gantung keramik putih|350000
+4|Lampu LED Philips|Lampu LED 12 watt cahaya putih|45000
+4|Kabel NYM Supreme|Kabel listrik 2x1.5 mm per roll 50m|450000
+4|Saklar Panasonic|Saklar tunggal tanam|28000
